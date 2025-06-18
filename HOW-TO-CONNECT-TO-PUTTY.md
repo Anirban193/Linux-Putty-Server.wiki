@@ -1,0 +1,6 @@
+Welcome to the Linux-Putty-Server wiki!
+
+STEP 1 : DOWNLOAD PUTTY APPLICATION
+STEP 2 : GET IP ADDRESS ,USERNAME,PASSWORD,& PPK FILE.
+DTWP 3 : COPY AND PASTE THE IMAGE OF PUTTY HERE.
+![PUTTY CAPTURE](https://github.com/user-attachments/assets/e9078248-9a98-462e-a96e-5f503154ea3f)
